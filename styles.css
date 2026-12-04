@@ -1,0 +1,116 @@
+
+/* General page styling */
+body {
+    background: linear-gradient(135deg, #f8bbd0, #ce93d8, #b39ddb);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 40px 15px;
+    min-height: 100vh;
+}
+
+/* Main profile card */
+.profile-card {
+    background-color: white;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(80, 30, 100, 0.2);
+}
+
+/* Main heading */
+h1 {
+    color: #9c27b0;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Name heading */
+h2 {
+    color: #e91e63;
+    font-size: 25px;
+}
+
+/* Section headings */
+h3 {
+    color: #8e24aa;
+    font-size: 19px;
+}
+
+/* Paragraph styling */
+p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Introduction */
+.intro {
+    margin-bottom: 25px;
+    padding: 10px;
+}
+
+/* Individual sections */
+.section {
+    background-color: #fce4ec;
+    padding: 15px;
+    margin: 18px 0;
+    border-radius: 15px;
+    border-left: 5px solid #ba68c8;
+    transition: 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+    background-color: #f3e5f5;
+}
+
+/* Contact button */
+button {
+    background: linear-gradient(45deg, #e91e63, #9c27b0);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 30px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(156, 39, 176, 0.3);
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+footer p {
+    color: #9c27b0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .profile-card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
+
+
